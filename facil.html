@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function barajar(cartas){
+            for (let i = 0; i < cartas.length; i++) {
+                let j = Math.floor(Math.random() * i + 1);
+                [cartas[i], cartas[j] = cartas[j], cartas[i]];
+            }
+            return cartas;
+        }
+    </script>
+</head>
+<body>
+    <h1 align="center">JUEGO DE LAS PAREJAS</h1>
+    <h2 align="center">Nivel: Fácil</h2>
+    <table align="center">
+        <tr>
+            <td id="1"><img src="imagenes/carta.jpg"></td>
+            <td id="2"><img src="imagenes/carta.jpg"></td>
+            <td id="3"><img src="imagenes/carta.jpg"></td>
+            <td id="4"><img src="imagenes/carta.jpg"></td>
+        </tr>
+        <tr>
+            <td id="5"><img src="imagenes/carta.jpg"></td>
+            <td id="6"><img src="imagenes/carta.jpg"></td>
+            <td id="7"><img src="imagenes/carta.jpg"></td>
+            <td id="8"><img src="imagenes/carta.jpg"></td>
+        </tr>
+        <tr>
+            <td id="9"><img src="imagenes/carta.jpg"></td>
+            <td id="10"><img src="imagenes/carta.jpg"></td>
+            <td id="11"><img src="imagenes/carta.jpg"></td>
+            <td id="12"><img src="imagenes/carta.jpg"></td>
+        </tr>
+        <tr>
+            <td id="13"><img src="imagenes/carta.jpg"></td>
+            <td id="14"><img src="imagenes/carta.jpg"></td>
+            <td id="15"><img src="imagenes/carta.jpg"></td>
+            <td id="16"><img src="imagenes/carta.jpg"></td>
+        </tr>
+            
+    </table>
+    <script>
+        let cartas = [
+            'imagenes/corazon.jpg', 'imagenes/trebol.jpg','imagenes/cuadrado.jpg', 'imagenes/circulo.jpg',
+            'imagenes/corazon.jpg', 'imagenes/trebol.jpg','imagenes/cuadrado.jpg', 'imagenes/circulo.jpg',
+            'imagenes/perro.jpg', 'imagenes/diamante.jpg', 'imagenes/flor.jpg', 'imagenes/musica.jpg',
+            'imagenes/perro.jpg', 'imagenes/diamante.jpg', 'imagenes/flor.jpg', 'imagenes/musica.jpg'
+        ]
+        var imagenes = barajar(cartas);
+
+        for (let i = 0; i < imagenes.length; i++) {
+            document.getElementById(i+1).dataset.image = imagenes[i];
+        }
+        
+    </script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+body {
+            font-family: Arial, sans-serif;
+            background-color: #f7f7f7;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1, h2 {
+            color: #fb6f92;
+            text-shadow:
+                0.5px 0.5px 0 black,
+                -0.5px 0.5px 0 black,
+                0.5px -0.5px 0 black,
+                -0.5px -0.5px 0 black;
+        }
+
+        table {
+
+            border-collapse: collapse;
+        }
+
+        td {
+            width: 120px;   
+            height: 90px;  
+            border: 2px solid #ccc;
+            background-color: #ffffff;
+            text-align: center;
+            vertical-align: middle;
+            padding: 5px;
+        }
+
+        td img {
+            width: 100px;  
+            height: 75px;
+            object-fit: contain; 
+        }
+
+        #div1 {
+            margin-top: 20px;
+            font-size: 18px;
+            color: #444;
+        }
